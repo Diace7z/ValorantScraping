@@ -27,7 +27,16 @@ def link_id(ids, ep_act = 'V25A2'):
                 'E9A2':'292f58db-4c17-89a7-b1c0-ba988f0e9d98',
                 'E9A3':'dcde7346-4085-de4f-c463-2489ed47983b',
                 'V25A1':'476b0893-4c2e-abd6-c5fe-708facff0772',
-                'V25A2':'16118998-4705-5813-86dd-0292a2439d90',}
+                'V25A2':'16118998-4705-5813-86dd-0292a2439d90',
+                'V25A3':'aef237a0-494d-3a14-a1c8-ec8de84e309c',
+                'V25A4':'ac12e9b3-47e6-9599-8fa1-0bb473e5efc7',
+                'V25A5':'5adc33fa-4f30-2899-f131-6fba64c5dd3a',
+                'V25A6':'4c4b8cff-43eb-13d3-8f14-96b783c90cd2',
+                'V26A1':'3ea2b318-423b-cf86-25da-7cbb0eefbe2d',
+                'V26A2':'9d85c932-4820-c060-09c3-668636d4df1b',
+                'V26A3':'ce2783e8-44fc-dd48-3da3-33b5ba6c4a22',
+                'V26A4':'4f0864e2-40af-28a4-de2c-0e9e64e75f23'
+}
     ids = str(ids)
     ids = ids.replace("#","%23")
     ep_act_code = episode[ep_act]
