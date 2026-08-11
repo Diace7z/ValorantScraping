@@ -12,7 +12,7 @@ import random
 import re
 import os
 import winsound
-def sidebar(driver,dv_num=3, error = 'n'):
+def sidebar(driver,dv_num=2, error = 'n'):
     sidebar_xpath=f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div/div'
                    #//*[@id="app"]/div[2]/div[3]/div/main/div[3]          /div/div[2]/div[3]/div/div[1]
                    #//*[@id="app"]/div[2]/div[3]/div/main/div[3]          /div/div[2]/div[3]/div
