@@ -13,13 +13,18 @@ import re
 import os
 import winsound
 
-def mainbar(driver, dv_num=3, error='n'):
+def mainbar(driver, dv_num=2, error='n'):
     overview=[]
     #rank, rank_rating, rank_number, level, match, playtime_hours
     general = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[1]/div[1]/div[2]/div[1]/div[2]/div/div/div/div[{i}]' for i in range(1,4)]
-    playtime = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[1]/div[1]/div[1]/div/span[{i}]' for i in range(1,2)]
+
+                #//*[@id="app"]/div[2]/div[3]/div/main/div[2]       /div/div[2]/div[3]/div/div[2]/div[1]/div[1]/div[2]/div[1]/div[2]/div/div/div/div[1]
+    playtime = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[1]/div[1]/div[1]/div/span[{i}]' for i in range(1,2)] #playtime and matches
+                 #//*[@id="app"]/div[2]/div[3]/div/main/div[2]       /div/div[2]/div[3]/div/div[2]/div[1]/div[1]/div[1]/div/span[i]
     main_1 = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[1]/div[1]/div[2]/div[2]/div[{i}]/div/div[2]/span[2]' for i in range(1,5)]
+                 #
     main_2 = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[1]/div[1]/div[2]/div[4]/div[{i}]' for i in range(1,13)]
+                 #
     main_3 = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[1]/div[2]/div[2]/div[2]/div[{i}]' for i in range(1,4)]
     agents = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[2]/div/div/div/div[2]/div/div[{j}]/div[{i}]' for j in range(1,6,2) for i in range(1,9)]
     score = [f'//*[@id="app"]/div[2]/div[3]/div/main/div[{dv_num}]/div/div[2]/div[3]/div/div[2]/div[1]/div[2]/div[2]/div[1]/div/div[2]/div[2]']
